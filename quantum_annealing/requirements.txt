@@ -1,3 +1,7 @@
-cudaq
+dimod
+dwave-samplers
 numpy
-scipy
+pandas
+yfinance
+matplotlib
+pytest

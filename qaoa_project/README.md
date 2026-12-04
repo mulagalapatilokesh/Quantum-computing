@@ -1,4 +1,4 @@
-# QAOA Project
+c# QAOA Project
 
 A step-by-step build of QAOA with NVIDIA CUDA-Q. Every step done in the Codespace is logged here.
 
